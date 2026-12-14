@@ -13,15 +13,15 @@
       "name": "Main tour"
     },
     "winner": {
-      "id": null,
-      "name": "",
+      "id": 94493,
+      "name": "Martin Landaluce",
       "seed": null,
-      "countryAcr": "",
-      "birthday": null,
-      "height": null,
-      "age": null
+      "countryAcr": "ESP",
+      "birthday": "2006-01-08",
+      "height": "193",
+      "age": 20.91
     },
-    "completed": false
+    "completed": true
   },
   {
     "name": "Nitto ATP Finals - Turin",

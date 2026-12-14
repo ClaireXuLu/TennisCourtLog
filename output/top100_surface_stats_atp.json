@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796640690,
+  "generated_at": 1797266542,
   "tour": "atp",
   "data": [
     {
@@ -9961,10 +9961,10 @@
         },
         "surface": {
           "Hard": {
-            "w": 8,
+            "w": 13,
             "l": 13,
-            "total": 21,
-            "pct": 38.1,
+            "total": 26,
+            "pct": 50.0,
             "titles": {
               "grandSlam": 0,
               "atp1000": 0,
@@ -10004,10 +10004,10 @@
           }
         },
         "overall": {
-          "w": 15,
+          "w": 20,
           "l": 27,
-          "total": 42,
-          "pct": 35.7
+          "total": 47,
+          "pct": 42.6
         },
         "vsTop8": {
           "w": 0,
@@ -10028,10 +10028,10 @@
         },
         "surface": {
           "Hard": {
-            "w": 6,
+            "w": 11,
             "l": 9,
-            "total": 15,
-            "pct": 40.0,
+            "total": 20,
+            "pct": 55.0,
             "titles": {
               "grandSlam": 0,
               "atp1000": 0,
@@ -10071,10 +10071,10 @@
           }
         },
         "overall": {
-          "w": 13,
+          "w": 18,
           "l": 17,
-          "total": 30,
-          "pct": 43.3
+          "total": 35,
+          "pct": 51.4
         },
         "vsTop8": {
           "w": 0,

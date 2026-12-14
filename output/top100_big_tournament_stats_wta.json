@@ -1,5 +1,5 @@
 {
-  "last_updated": 1796640685,
+  "last_updated": 1797266539,
   "data": [
     {
       "player_name": "Alexandra Eala",
@@ -273,7 +273,7 @@
     },
     {
       "player_name": "Alina Charaeva",
-      "rank": 84,
+      "rank": 83,
       "dob": "2002-05-27",
       "ioc": "ARM",
       "points": 859,
@@ -543,7 +543,7 @@
     },
     {
       "player_name": "Alycia Parks",
-      "rank": 58,
+      "rank": 57,
       "dob": "2000-12-31",
       "ioc": "USA",
       "points": 1064,
@@ -948,7 +948,7 @@
     },
     {
       "player_name": "Anastasia Zakharova",
-      "rank": 99,
+      "rank": 98,
       "dob": "2002-01-18",
       "ioc": "RUS",
       "points": 772,
@@ -1083,10 +1083,10 @@
     },
     {
       "player_name": "Anhelina Kalinina",
-      "rank": 55,
+      "rank": 65,
       "dob": "1997-02-07",
       "ioc": "UKR",
-      "points": 1087,
+      "points": 992,
       "tournaments": [
         {
           "tourney_name": "Rome",
@@ -1353,7 +1353,7 @@
     },
     {
       "player_name": "Anna Blinkova",
-      "rank": 98,
+      "rank": 97,
       "dob": "1998-09-10",
       "ioc": "FRA",
       "points": 776,
@@ -1758,10 +1758,10 @@
     },
     {
       "player_name": "Antonia Ruzic",
-      "rank": 83,
+      "rank": 84,
       "dob": "2003-01-20",
       "ioc": "CRO",
-      "points": 867,
+      "points": 855,
       "tournaments": [
         {
           "tourney_name": "Dubai",
@@ -2703,7 +2703,7 @@
     },
     {
       "player_name": "Caty Mcnally",
-      "rank": 64,
+      "rank": 63,
       "dob": "2001-11-20",
       "ioc": "USA",
       "points": 999,
@@ -2973,7 +2973,7 @@
     },
     {
       "player_name": "Clara Tauson",
-      "rank": 57,
+      "rank": 56,
       "dob": "2002-12-21",
       "ioc": "DEN",
       "points": 1074,
@@ -3243,10 +3243,10 @@
     },
     {
       "player_name": "Cristina Bucsa",
-      "rank": 44,
+      "rank": 47,
       "dob": "1998-01-01",
       "ioc": "ESP",
-      "points": 1176,
+      "points": 1137,
       "tournaments": [
         {
           "tourney_name": "Us Open",
@@ -3783,7 +3783,7 @@
     },
     {
       "player_name": "Dayana Yastremska",
-      "rank": 100,
+      "rank": 99,
       "dob": "2000-05-15",
       "ioc": "UKR",
       "points": 770,
@@ -5267,143 +5267,8 @@
       ]
     },
     {
-      "player_name": "Fiona Ferro",
-      "rank": 96,
-      "dob": "1997-03-12",
-      "ioc": "FRA",
-      "points": 782,
-      "tournaments": [
-        {
-          "tourney_name": "Roland Garros",
-          "level": "Grand Slam",
-          "best_round": "R16",
-          "W": 5,
-          "L": 11,
-          "winrate": 0.312,
-          "titles": false
-        },
-        {
-          "tourney_name": "Us Open",
-          "level": "Grand Slam",
-          "best_round": "R32",
-          "W": 3,
-          "L": 3,
-          "winrate": 0.5,
-          "titles": 0
-        },
-        {
-          "tourney_name": "Australian Open",
-          "level": "Grand Slam",
-          "best_round": "R32",
-          "W": 3,
-          "L": 5,
-          "winrate": 0.375,
-          "titles": false
-        },
-        {
-          "tourney_name": "Canada",
-          "level": "WTA 1000",
-          "best_round": "R32",
-          "W": 1,
-          "L": 1,
-          "winrate": 0.5,
-          "titles": false
-        },
-        {
-          "tourney_name": "Wimbledon",
-          "level": "Grand Slam",
-          "best_round": "R128",
-          "W": 0,
-          "L": 2,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Miami",
-          "level": "WTA 1000",
-          "best_round": "R128",
-          "W": 0,
-          "L": 1,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Indian Wells",
-          "level": "WTA 1000",
-          "best_round": "R128",
-          "W": 0,
-          "L": 1,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Doha",
-          "level": "WTA 1000",
-          "best_round": null,
-          "W": 0,
-          "L": 0,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Dubai",
-          "level": "WTA 1000",
-          "best_round": null,
-          "W": 0,
-          "L": 0,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Madrid",
-          "level": "WTA 1000",
-          "best_round": null,
-          "W": 0,
-          "L": 0,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Rome",
-          "level": "WTA 1000",
-          "best_round": null,
-          "W": 0,
-          "L": 0,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Cincinnati",
-          "level": "WTA 1000",
-          "best_round": null,
-          "W": 0,
-          "L": 0,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Beijing",
-          "level": "WTA 1000",
-          "best_round": null,
-          "W": 0,
-          "L": 0,
-          "winrate": 0.0,
-          "titles": false
-        },
-        {
-          "tourney_name": "Wuhan",
-          "level": "WTA 1000",
-          "best_round": null,
-          "W": 0,
-          "L": 0,
-          "winrate": 0.0,
-          "titles": false
-        }
-      ]
-    },
-    {
       "player_name": "Francesca Jones",
-      "rank": 97,
+      "rank": 96,
       "dob": "2000-09-19",
       "ioc": "GBR",
       "points": 778,
@@ -5538,7 +5403,7 @@
     },
     {
       "player_name": "Hailey Baptiste",
-      "rank": 45,
+      "rank": 44,
       "dob": "2001-11-03",
       "ioc": "USA",
       "points": 1153,
@@ -6078,7 +5943,7 @@
     },
     {
       "player_name": "Janice Tjen",
-      "rank": 60,
+      "rank": 59,
       "dob": "2002-05-06",
       "ioc": "INA",
       "points": 1033,
@@ -6617,6 +6482,141 @@
       ]
     },
     {
+      "player_name": "Jessica Bouzas Maneiro",
+      "rank": 100,
+      "dob": "2002-09-24",
+      "ioc": "ESP",
+      "points": 769,
+      "tournaments": [
+        {
+          "tourney_name": "Wimbledon",
+          "level": "Grand Slam",
+          "best_round": "R16",
+          "W": 7,
+          "L": 4,
+          "winrate": 0.636,
+          "titles": false
+        },
+        {
+          "tourney_name": "Cincinnati",
+          "level": "WTA 1000",
+          "best_round": "R16",
+          "W": 5,
+          "L": 3,
+          "winrate": 0.625,
+          "titles": false
+        },
+        {
+          "tourney_name": "Canada",
+          "level": "WTA 1000",
+          "best_round": "QF",
+          "W": 5,
+          "L": 2,
+          "winrate": 0.714,
+          "titles": 0
+        },
+        {
+          "tourney_name": "Madrid",
+          "level": "WTA 1000",
+          "best_round": "R64",
+          "W": 3,
+          "L": 3,
+          "winrate": 0.5,
+          "titles": false
+        },
+        {
+          "tourney_name": "Us Open",
+          "level": "Grand Slam",
+          "best_round": "R32",
+          "W": 3,
+          "L": 3,
+          "winrate": 0.5,
+          "titles": 0
+        },
+        {
+          "tourney_name": "Roland Garros",
+          "level": "Grand Slam",
+          "best_round": "R32",
+          "W": 2,
+          "L": 3,
+          "winrate": 0.4,
+          "titles": false
+        },
+        {
+          "tourney_name": "Beijing",
+          "level": "WTA 1000",
+          "best_round": "R32",
+          "W": 2,
+          "L": 2,
+          "winrate": 0.5,
+          "titles": false
+        },
+        {
+          "tourney_name": "Australian Open",
+          "level": "Grand Slam",
+          "best_round": "R64",
+          "W": 1,
+          "L": 2,
+          "winrate": 0.333,
+          "titles": 0
+        },
+        {
+          "tourney_name": "Indian Wells",
+          "level": "WTA 1000",
+          "best_round": "R64",
+          "W": 1,
+          "L": 2,
+          "winrate": 0.333,
+          "titles": false
+        },
+        {
+          "tourney_name": "Rome",
+          "level": "WTA 1000",
+          "best_round": "R64",
+          "W": 1,
+          "L": 2,
+          "winrate": 0.333,
+          "titles": 0
+        },
+        {
+          "tourney_name": "Wuhan",
+          "level": "WTA 1000",
+          "best_round": "R32",
+          "W": 1,
+          "L": 1,
+          "winrate": 0.5,
+          "titles": 0
+        },
+        {
+          "tourney_name": "Miami",
+          "level": "WTA 1000",
+          "best_round": "R128",
+          "W": 0,
+          "L": 2,
+          "winrate": 0.0,
+          "titles": false
+        },
+        {
+          "tourney_name": "Doha",
+          "level": "WTA 1000",
+          "best_round": "R64",
+          "W": 0,
+          "L": 1,
+          "winrate": 0.0,
+          "titles": false
+        },
+        {
+          "tourney_name": "Dubai",
+          "level": "WTA 1000",
+          "best_round": "R64",
+          "W": 0,
+          "L": 1,
+          "winrate": 0.0,
+          "titles": false
+        }
+      ]
+    },
+    {
       "player_name": "Jessica Pegula",
       "rank": 5,
       "dob": "1994-02-24",
@@ -6888,7 +6888,7 @@
     },
     {
       "player_name": "Kamilla Rakhimova",
-      "rank": 59,
+      "rank": 58,
       "dob": "2001-08-28",
       "ioc": "UZB",
       "points": 1059,
@@ -7293,7 +7293,7 @@
     },
     {
       "player_name": "Katerina Siniakova",
-      "rank": 46,
+      "rank": 45,
       "dob": "1996-05-10",
       "ioc": "CZE",
       "points": 1143,
@@ -7698,7 +7698,7 @@
     },
     {
       "player_name": "Kimberly Birrell",
-      "rank": 47,
+      "rank": 46,
       "dob": "1998-04-29",
       "ioc": "AUS",
       "points": 1137,
@@ -7833,7 +7833,7 @@
     },
     {
       "player_name": "Lanlana Tararudee",
-      "rank": 63,
+      "rank": 62,
       "dob": "2004-07-07",
       "ioc": "THA",
       "points": 1000,
@@ -8778,7 +8778,7 @@
     },
     {
       "player_name": "Magdalena Frech",
-      "rank": 51,
+      "rank": 50,
       "dob": "1997-12-15",
       "ioc": "POL",
       "points": 1110,
@@ -10533,7 +10533,7 @@
     },
     {
       "player_name": "Paula Badosa",
-      "rank": 56,
+      "rank": 55,
       "dob": "1997-11-15",
       "ioc": "ESP",
       "points": 1076,
@@ -11478,10 +11478,10 @@
     },
     {
       "player_name": "Sonay Kartal",
-      "rank": 50,
+      "rank": 51,
       "dob": "2001-10-28",
       "ioc": "GBR",
-      "points": 1124,
+      "points": 1109,
       "tournaments": [
         {
           "tourney_name": "Indian Wells",
@@ -12018,7 +12018,7 @@
     },
     {
       "player_name": "Tatjana Maria",
-      "rank": 65,
+      "rank": 64,
       "dob": "1987-08-08",
       "ioc": "GER",
       "points": 996,
@@ -13098,7 +13098,7 @@
     },
     {
       "player_name": "Yulia Putintseva",
-      "rank": 62,
+      "rank": 61,
       "dob": "1995-01-07",
       "ioc": "KAZ",
       "points": 1000,
@@ -13368,7 +13368,7 @@
     },
     {
       "player_name": "Zeynep Sonmez",
-      "rank": 61,
+      "rank": 60,
       "dob": "2002-04-30",
       "ioc": "TUR",
       "points": 1011,
